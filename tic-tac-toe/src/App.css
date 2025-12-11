@@ -40,3 +40,11 @@
 .read-the-docs {
   color: #888;
 }
+.square{
+  border: solid blue ;
+}
+.box-board{
+  padding: 1rem;
+  border: solid black;
+  border-radius: 30px;
+}
